@@ -2519,19 +2519,6 @@
       "genero": "Terror",
       "jogadores": 1,
       "geradoPorIA": true
-    },
-    {
-      "id": "3",
-      "titulo": "T8 Newgen",
-      "desc": "",
-      "capa": "",
-      "logo": "",
-      "background": "",
-      "hours": "",
-      "year": "",
-      "rate": "",
-      "rom": "https://romsfun.com/download/t8-newgen-234108/1",
-      "destaque": false
     }
   ],
   "gc": [
