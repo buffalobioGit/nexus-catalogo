@@ -2519,6 +2519,22 @@
       "genero": "Terror",
       "jogadores": 1,
       "geradoPorIA": true
+    },
+    {
+      "id": "3",
+      "titulo": "Elminage II: Sousei no Megami to Unmei no Daichi",
+      "desc": "Elminage II: Sousei no Megami to Unmei no Daichi transporta o jogador para um mundo de fantasia repleto de masmorras, monstros e segredos antigos. Como um aventureiro, você deve reunir um grupo, explorar labirintos complexos e desvendar a trama que envolve deuses e destinos entrelaçados, tudo com mecânicas clássicas de RPG de mesa adaptadas ao portátil.",
+      "capa": "covers/covers_psp/elminage-ii-sousei-no-megami-to-unmei-no-daichi.webp",
+      "logo": "play_game_logos/elminage-ii-sousei-no-megami-to-unmei-no-daichi-logo.webp",
+      "background": "",
+      "hours": "30h",
+      "year": "2008",
+      "rate": "8.3",
+      "rom": "https://romsfun.com/download/elminage-ii-sousei-no-megami-to-unmei-no-daichi-17304/1",
+      "destaque": false,
+      "genero": "RPG",
+      "jogadores": 1,
+      "geradoPorIA": true
     }
   ],
   "gc": [
