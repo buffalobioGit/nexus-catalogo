@@ -2503,6 +2503,22 @@
       "genero": "Tiro",
       "jogadores": 2,
       "geradoPorIA": true
+    },
+    {
+      "id": "2",
+      "titulo": "Chaos;Head Noah",
+      "desc": "Em um futuro próximo, estudantes de Towa City são envolvidos em uma série de assassinatos misteriosos que parecem estar ligados a delírios e teorias conspiratórias. O protagonista, Takuru Miyashiro, luta para distinguir realidade de alucinação enquanto desvenda segredos sombrios que ameaçam sua sanidade e o destino da cidade.",
+      "capa": "covers/covers_psp/chaos-head-noah.webp",
+      "logo": "play_game_logos/chaos-head-noah-logo.webp",
+      "background": "backgrounds/chaos-head-noah-hero.webp",
+      "hours": "12h",
+      "year": "2008",
+      "rate": "8.2",
+      "rom": "https://romsfun.com/download/chaos-head-noah-14738/3",
+      "destaque": false,
+      "genero": "Terror",
+      "jogadores": 1,
+      "geradoPorIA": true
     }
   ],
   "gc": [
