@@ -2968,7 +2968,24 @@
   "pce": [],
   "ws": [],
   "wii": [],
-  "n3ds": [],
+  "n3ds": [
+    {
+      "id": "1",
+      "titulo": "Yu-Gi-Oh! Duel Links",
+      "desc": "Yu‑Gi‑Oh! Duel Links traz a icônica batalha de cartas para o 3DS, permitindo que você invoque monstros lendários e desafie adversários em duelos estratégicos. Com mecânicas simplificadas e eventos temáticos, o jogo oferece uma experiência acessível que captura a essência do anime enquanto desafia sua habilidade de montar decks vencedores.",
+      "capa": "covers/covers_n3ds/yu-gi-oh-duel-links.webp",
+      "logo": "play_game_logos/yu-gi-oh-duel-links-logo.webp",
+      "background": "backgrounds/yu-gi-oh-duel-links-hero.webp",
+      "hours": "30h",
+      "year": "2017",
+      "rate": "7.5",
+      "rom": "https://romsfun.com/download/yu-gi-oh-zexal-world-duel-carnival-44509/1",
+      "destaque": false,
+      "genero": "Estratégia",
+      "jogadores": 1,
+      "geradoPorIA": true
+    }
+  ],
   "saturn": [
     {
       "id": "1",
