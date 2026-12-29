@@ -2946,7 +2946,24 @@
       "geradoPorIA": true
     }
   ],
-  "n64": [],
+  "n64": [
+    {
+      "id": "1",
+      "titulo": "Doubutsu no Mori",
+      "desc": "Em um vilarejo habitado por animais falantes, você chega para construir sua nova vida, personalizando sua casa, decorando o ambiente e interagindo com os moradores. Cada dia traz eventos únicos, como festas, pescarias e coleções, incentivando a exploração e a criatividade em um mundo tranquilo e cheio de charme.",
+      "capa": "covers/covers_n64/doubutsu-no-mori.webp",
+      "logo": "play_game_logos/doubutsu-no-mori-logo.webp",
+      "background": "backgrounds/doubutsu-no-mori-hero.webp",
+      "hours": "15h",
+      "year": "2001",
+      "rate": "8.5",
+      "rom": "https://romsfun.com/download/doubutsu-no-mori-10309/2",
+      "destaque": false,
+      "genero": "Aventura",
+      "jogadores": 1,
+      "geradoPorIA": true
+    }
+  ],
   "nds": [
     {
       "id": "1",
