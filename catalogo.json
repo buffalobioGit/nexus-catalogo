@@ -2947,7 +2947,24 @@
     }
   ],
   "n64": [],
-  "nds": [],
+  "nds": [
+    {
+      "id": "1",
+      "titulo": "Densetsu no Starfy 4",
+      "desc": "Starfy, o pequeno peixe-estrela, embarca em uma nova aventura nas profundezas do oceano para resgatar seus amigos e desvendar mistérios marinhos. Com desafios de plataforma, puzzles e encontros divertidos, o jogo oferece um mundo colorido e cheio de charme para explorar.",
+      "capa": "covers/covers_nds/densetsu-no-starfy-4.webp",
+      "logo": "play_game_logos/densetsu-no-starfy-4-logo.webp",
+      "background": "backgrounds/densetsu-no-starfy-4-hero.webp",
+      "hours": "8h",
+      "year": "2008",
+      "rate": "8.5",
+      "rom": "https://romsfun.com/download/densetsu-no-stafy-4-114985/1",
+      "destaque": false,
+      "genero": "Plataforma",
+      "jogadores": 1,
+      "geradoPorIA": true
+    }
+  ],
   "pce": [],
   "ws": [],
   "wii": [],
