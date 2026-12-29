@@ -2952,6 +2952,23 @@
   "ws": [],
   "wii": [],
   "n3ds": [],
-  "saturn": [],
+  "saturn": [
+    {
+      "id": "1",
+      "titulo": "Tengai Makyou Zero",
+      "desc": "Em um mundo de fantasia inspirado no folclore japonês, o herói embarca numa jornada épica para restaurar a paz em um reino assolado por forças sombrias. Com uma narrativa rica e personagens carismáticos, o jogo combina exploração, batalhas estratégicas e humor, oferecendo uma experiência imersiva que captura a essência dos RPGs clássicos dos anos 90.",
+      "capa": "covers/covers_saturn/tengai-makyou-zero.webp",
+      "logo": "play_game_logos/tengai-makyou-zero-logo.webp",
+      "background": "backgrounds/tengai-makyou-zero-hero.webp",
+      "hours": "30h",
+      "year": "1995",
+      "rate": "8.2",
+      "rom": "https://romsfun.com/download/tengai-makyou-daiyon-no-mokushiroku-the-apocalypse-iv-104698/5",
+      "destaque": false,
+      "genero": "RPG",
+      "jogadores": 1,
+      "geradoPorIA": true
+    }
+  ],
   "j2me": []
 }
