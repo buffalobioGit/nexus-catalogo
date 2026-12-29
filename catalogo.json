@@ -2580,6 +2580,22 @@
       "genero": "RPG",
       "jogadores": 1,
       "geradoPorIA": true
+    },
+    {
+      "id": "4",
+      "titulo": "Tekken 6",
+      "desc": "Tekken 6 traz a icônica franquia de artes marciais para a PSP, oferecendo combates intensos e um extenso elenco de lutadores com movimentos únicos. O modo história apresenta uma trama de conspiração global, enquanto o modo versus permite duelos frenéticos em qualquer lugar.",
+      "capa": "covers/covers_psp/tekken-6.webp",
+      "logo": "play_game_logos/tekken-6-logo.webp",
+      "background": "backgrounds/tekken-6-hero.webp",
+      "hours": "20h",
+      "year": "2007",
+      "rate": "8.5",
+      "rom": "https://romsfun.com/download/tekken-6-11104/3",
+      "destaque": false,
+      "genero": "Luta",
+      "jogadores": 2,
+      "geradoPorIA": true
     }
   ],
   "gc": [
