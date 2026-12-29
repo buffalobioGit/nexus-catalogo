@@ -2945,5 +2945,13 @@
       "jogadores": 1,
       "geradoPorIA": true
     }
-  ]
+  ],
+  "n64": [],
+  "nds": [],
+  "pce": [],
+  "ws": [],
+  "wii": [],
+  "n3ds": [],
+  "saturn": [],
+  "j2me": []
 }
