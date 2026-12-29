@@ -2501,6 +2501,22 @@
       "genero": "Ação",
       "jogadores": 2,
       "geradoPorIA": true
+    },
+    {
+      "id": "116",
+      "titulo": "Worms 3D",
+      "desc": "Worms 3D traz a clássica batalha de vermes em um ambiente tridimensional, onde equipes se enfrentam usando um arsenal criativo e explosivo. Cada turno exige estratégia e timing, enquanto o humor característico da série garante diversão constante.",
+      "capa": "covers/covers_ps2/worms-3d.webp",
+      "logo": "play_game_logos/worms-3d-logo.webp",
+      "background": "backgrounds/worms-3d-hero.webp",
+      "hours": "12h",
+      "year": "2005",
+      "rate": "7.5",
+      "rom": "https://romsfun.com/download/worms-3d-2-106994",
+      "destaque": false,
+      "genero": "Estratégia",
+      "jogadores": 4,
+      "geradoPorIA": true
     }
   ],
   "psp": [
