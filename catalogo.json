@@ -2517,6 +2517,19 @@
       "genero": "Estratégia",
       "jogadores": 4,
       "geradoPorIA": true
+    },
+    {
+      "id": "117",
+      "titulo": "Gta Vice City Remix Alpha",
+      "desc": "",
+      "capa": "",
+      "logo": "",
+      "background": "",
+      "hours": "",
+      "year": "",
+      "rate": "",
+      "rom": "https://romsfun.com/download/gta-vice-city-remix-alpha-218341",
+      "destaque": false
     }
   ],
   "psp": [
