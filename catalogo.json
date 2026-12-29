@@ -2965,7 +2965,24 @@
       "geradoPorIA": true
     }
   ],
-  "pce": [],
+  "pce": [
+    {
+      "id": "1",
+      "titulo": "Zero4 Champ",
+      "desc": "Zero4 Champ traz a adrenalina das corridas de kart em pistas cheias de curvas desafiadoras e obstáculos inesperados, onde cada volta exige precisão e estratégia. Com um visual vibrante e trilha sonora empolgante, o jogo captura a essência das competições de rua dos anos 90, oferecendo desafios que testam tanto a habilidade quanto a coragem do piloto.",
+      "capa": "covers/covers_pce/zero4-champ.webp",
+      "logo": "play_game_logos/zero4-champ-logo.webp",
+      "background": "backgrounds/zero4-champ-hero.webp",
+      "hours": "10h",
+      "year": "1991",
+      "rate": "7.5",
+      "rom": "https://romsfun.com/download/zero4-champ-155321/2",
+      "destaque": false,
+      "genero": "Corrida",
+      "jogadores": 2,
+      "geradoPorIA": true
+    }
+  ],
   "ws": [],
   "wii": [],
   "n3ds": [
