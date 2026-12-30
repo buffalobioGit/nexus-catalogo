@@ -3509,6 +3509,22 @@
       "genero": "Corrida",
       "jogadores": 1,
       "geradoPorIA": true
+    },
+    {
+      "id": "2",
+      "titulo": "Spider-Man: Web of Shadows",
+      "desc": "Peter Parker enfrenta uma invasão de simbiontes que transformam Nova York em um caos biotecnológico, forçando o Homem-Aranha a escolher entre alianças inesperadas e métodos mais agressivos. Cada decisão molda a narrativa, oferecendo caminhos sombrios ou heroicos enquanto ele luta para salvar a cidade que ama, tudo em meio a intensas batalhas e acrobacias sobre os arranha-céus.",
+      "capa": "covers/covers_x360/spider-man-web-of-shadows.webp",
+      "logo": "play_game_logos/spider-man-web-of-shadows-logo.webp",
+      "background": "backgrounds/spider-man-web-of-shadows-hero.webp",
+      "hours": "10h",
+      "year": "2008",
+      "rate": "7.2",
+      "rom": "https://romsfun.com/download/spider-man-web-of-shadows-4-98713/1",
+      "destaque": false,
+      "genero": "Ação",
+      "jogadores": 1,
+      "geradoPorIA": true
     }
   ]
 }
