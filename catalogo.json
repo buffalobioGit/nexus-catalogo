@@ -3132,6 +3132,19 @@
       "genero": "Plataforma",
       "jogadores": 1,
       "geradoPorIA": true
+    },
+    {
+      "id": "3",
+      "titulo": "Tails Adventure",
+      "desc": "",
+      "capa": "covers/covers_gg/tails-adventure.webp",
+      "logo": "play_game_logos/tails-adventure-logo.webp",
+      "background": "backgrounds/tails-adventure-hero.webp",
+      "hours": "",
+      "year": "",
+      "rate": "",
+      "rom": "https://romsfun.com/download/tails-adventure-123337/1",
+      "destaque": false
     }
   ],
   "s32x": [
