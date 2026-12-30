@@ -3118,7 +3118,24 @@
       "geradoPorIA": true
     }
   ],
-  "s32x": [],
+  "s32x": [
+    {
+      "id": "1",
+      "titulo": "Knuckles' Chaotix",
+      "desc": "Knuckles' Chaotix acompanha o ouriço azul e seus novos aliados em uma jornada cheia de ação, explorando níveis cheios de obstáculos e inimigos enquanto coletam itens especiais. O jogo combina mecânicas de plataforma com a dinâmica de personagens ligados por correntes, oferecendo desafios únicos e trilha sonora vibrante.",
+      "capa": "covers/covers_s32x/knuckles-chaotix.webp",
+      "logo": "play_game_logos/knuckles-chaotix-logo.webp",
+      "background": "backgrounds/knuckles-chaotix-hero.webp",
+      "hours": "6h",
+      "year": "1995",
+      "rate": "7.2",
+      "rom": "https://romsfun.com/download/knuckles-chaotix-151655/2",
+      "destaque": false,
+      "genero": "Plataforma",
+      "jogadores": 1,
+      "geradoPorIA": true
+    }
+  ],
   "dc": [],
   "pc": [
     {
