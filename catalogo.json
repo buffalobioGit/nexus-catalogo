@@ -3108,6 +3108,22 @@
       "rate": "",
       "rom": "https://romsfun.com/download/pokemon-mystery-dungeon-go-for-it-radiant-adventure-squad-153647/1",
       "destaque": false
+    },
+    {
+      "id": "2",
+      "titulo": "Super Smash Bros. Brawl",
+      "desc": "Super Smash Bros. Brawl reúne um vasto elenco de personagens icônicos de diversas franquias da Nintendo em frenéticas batalhas de arena. Com modos variados, incluindo aventuras, desafios e partidas rápidas, o jogo oferece ação constante e estratégias únicas para cada lutador, garantindo diversão para novatos e veteranos.",
+      "capa": "covers/covers_wii/super-smash-bros-brawl.webp",
+      "logo": "play_game_logos/super-smash-bros-brawl-logo.webp",
+      "background": "backgrounds/super-smash-bros-brawl-hero.webp",
+      "hours": "15h",
+      "year": "2008",
+      "rate": "8.6",
+      "rom": "https://romsfun.com/download/super-smash-bros-brawl-66108-13367/3",
+      "destaque": false,
+      "genero": "Luta",
+      "jogadores": 4,
+      "geradoPorIA": true
     }
   ],
   "n3ds": [
