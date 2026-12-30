@@ -3557,6 +3557,22 @@
       "genero": "Corrida",
       "jogadores": 2,
       "geradoPorIA": true
+    },
+    {
+      "id": "5",
+      "titulo": "Gears of War 3",
+      "desc": "Em Gears of War 3, a humanidade luta contra a ameaça implacável dos Locust e da nova raça dos Swarm, enquanto antigos aliados se reúnem para uma última batalha épica. O jogo combina ação frenética, estratégias de cobertura e momentos emocionantes que testam a coragem dos soldados em um cenário devastado pela guerra.",
+      "capa": "covers/covers_x360/gears-of-war-3.webp",
+      "logo": "play_game_logos/gears-of-war-3-logo.webp",
+      "background": "backgrounds/gears-of-war-3-hero.webp",
+      "hours": "12h",
+      "year": "2011",
+      "rate": "9.0",
+      "rom": "https://romsfun.com/download/gears-of-war-3-47344/6",
+      "destaque": false,
+      "genero": "Tiro",
+      "jogadores": 4,
+      "geradoPorIA": true
     }
   ]
 }
