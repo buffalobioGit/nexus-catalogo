@@ -3426,6 +3426,22 @@
       "genero": "Plataforma",
       "jogadores": 2,
       "geradoPorIA": true
+    },
+    {
+      "id": "2",
+      "titulo": "Little Nightmares",
+      "desc": "Little Nightmares mergulha o jogador em um mundo sombrio e surreal, onde a pequena Six deve escapar de criaturas grotescas e ambientes opressivos. Cada nível combina desafios de plataforma e quebra-cabeças, exigindo astúcia e coragem para desvendar segredos enquanto a atmosfera de terror crescente mantém a tensão constante.",
+      "capa": "covers/covers_ps4/little-nightmares.webp",
+      "logo": "play_game_logos/little-nightmares-logo.webp",
+      "background": "backgrounds/little-nightmares-hero.webp",
+      "hours": "6h",
+      "year": "2017",
+      "rate": "8.5",
+      "rom": "https://romsfun.com/download/little-nightmares-91076/1",
+      "destaque": false,
+      "genero": "Terror",
+      "jogadores": 1,
+      "geradoPorIA": true
     }
   ],
   "xbox": [],
