@@ -3525,6 +3525,22 @@
       "genero": "Ação",
       "jogadores": 1,
       "geradoPorIA": true
+    },
+    {
+      "id": "3",
+      "titulo": "Sonic Generations",
+      "desc": "Sonic Generations celebra o legado do ouriço azul ao fundir suas duas eras icônicas em uma única aventura. Em níveis reimaginados, o Sonic clássico e o moderno correm lado a lado, enfrentando desafios de velocidade e plataformas que testam reflexos e criatividade. Cada fase traz nostalgia e inovação, oferecendo uma experiência vibrante para veteranos e novos fãs.",
+      "capa": "covers/covers_x360/sonic-generations.webp",
+      "logo": "play_game_logos/sonic-generations-logo.webp",
+      "background": "backgrounds/sonic-generations-hero.webp",
+      "hours": "12h",
+      "year": "2011",
+      "rate": "8.5",
+      "rom": "https://romsfun.com/download/sonic-generations-3-48089/1",
+      "destaque": false,
+      "genero": "Plataforma",
+      "jogadores": 1,
+      "geradoPorIA": true
     }
   ]
 }
