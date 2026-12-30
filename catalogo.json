@@ -3442,6 +3442,22 @@
       "genero": "Terror",
       "jogadores": 1,
       "geradoPorIA": true
+    },
+    {
+      "id": "3",
+      "titulo": "Deadpool",
+      "desc": "Deadpool coloca o anti-herói mais irreverente da Marvel em uma aventura cheia de humor ácido, ação frenética e quebras constantes da quarta parede. Enquanto tenta impedir um plano maligno, Wade Wilson enfrenta inimigos variados, usando suas habilidades de combate e sarcasmo para avançar pela trama cheia de referências pop.",
+      "capa": "covers/covers_ps4/deadpool.webp",
+      "logo": "play_game_logos/deadpool-logo.webp",
+      "background": "backgrounds/deadpool-hero.webp",
+      "hours": "10h",
+      "year": "2018",
+      "rate": "7.5",
+      "rom": "https://romsfun.com/download/deadpool-2-40108/1",
+      "destaque": false,
+      "genero": "Ação",
+      "jogadores": 1,
+      "geradoPorIA": true
     }
   ],
   "xbox": [],
