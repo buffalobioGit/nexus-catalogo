@@ -3508,6 +3508,22 @@
       "genero": "RPG",
       "jogadores": 1,
       "geradoPorIA": true
+    },
+    {
+      "id": "2",
+      "titulo": "Spider-Man 2",
+      "desc": "Peter Parker e Miles Morales retornam para proteger Nova York de ameaças ainda maiores, combinando habilidades aranha com um mundo aberto vibrante. A trama mistura ação frenética, exploração urbana e momentos emocionantes que testam os limites dos heróis.",
+      "capa": "covers/covers_xbox/spider-man-2.webp",
+      "logo": "play_game_logos/spider-man-2-logo.webp",
+      "background": "backgrounds/spider-man-2-hero.webp",
+      "hours": "12h",
+      "year": "2004",
+      "rate": "7.5",
+      "rom": "https://romsfun.com/download/spider-man-2-4-41835/1",
+      "destaque": false,
+      "genero": "Ação",
+      "jogadores": 1,
+      "geradoPorIA": true
     }
   ],
   "x360": [
