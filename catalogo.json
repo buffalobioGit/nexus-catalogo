@@ -2596,6 +2596,22 @@
       "genero": "Luta",
       "jogadores": 2,
       "geradoPorIA": true
+    },
+    {
+      "id": "5",
+      "titulo": "God of War: Chains of Olympus",
+      "desc": "Em \"God of War: Chains of Olympus\", Kratos embarca em uma missão épica para salvar o Olimpo de uma ameaça sombria que se espalha pelos céus da Grécia Antiga. Enquanto enfrenta deuses, monstros e criaturas lendárias, ele confronta seu passado turbulento, revelando segredos que moldam seu destino como o temido Fantasma de Esparta. A jornada combina combates intensos, quebra-cabeças desafiadores e uma narrativa profunda que mergulha o jogador em mitologia e tragédia.",
+      "capa": "covers/covers_psp/god-of-war-chains-of-olympus.webp",
+      "logo": "play_game_logos/god-of-war-chains-of-olympus-logo.webp",
+      "background": "backgrounds/god-of-war-chains-of-olympus-hero.webp",
+      "hours": "10h",
+      "year": "2008",
+      "rate": "9.2",
+      "rom": "https://romsfun.com/download/god-of-war-chains-of-olympus-11095/6",
+      "destaque": false,
+      "genero": "Ação",
+      "jogadores": 1,
+      "geradoPorIA": true
     }
   ],
   "gc": [
