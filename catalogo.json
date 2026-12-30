@@ -3362,6 +3362,22 @@
       "genero": "Estratégia",
       "jogadores": 4,
       "geradoPorIA": true
+    },
+    {
+      "id": "5",
+      "titulo": "Counter-Strike",
+      "desc": "Um intenso jogo de tiro em primeira pessoa que coloca duas equipes, terroristas e contra-terroristas, em confrontos táticos onde estratégia e reflexos são essenciais. Cada partida é um duelo de habilidades, onde o trabalho em equipe e a escolha de armas definem a vitória.",
+      "capa": "covers/covers_pc/counter-strike.webp",
+      "logo": "play_game_logos/counter-strike-logo.webp",
+      "background": "backgrounds/counter-strike-hero.webp",
+      "hours": "6h",
+      "year": "1999",
+      "rate": "9.0",
+      "rom": "https://romsfun.com/download/counter-strike-3-276690/1",
+      "destaque": false,
+      "genero": "Tiro",
+      "jogadores": 2,
+      "geradoPorIA": true
     }
   ],
   "ps3": [],
