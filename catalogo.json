@@ -3394,6 +3394,19 @@
       "genero": "Terror",
       "jogadores": 1,
       "geradoPorIA": true
+    },
+    {
+      "id": "7",
+      "titulo": "F1",
+      "desc": "",
+      "capa": "covers/covers_pc/f1.webp",
+      "logo": "play_game_logos/f1-logo.webp",
+      "background": "backgrounds/f1-hero.webp",
+      "hours": "",
+      "year": "",
+      "rate": "",
+      "rom": "https://romsfun.com/download/f1-2014-3-311254/1",
+      "destaque": false
     }
   ],
   "ps3": [],
