@@ -3458,6 +3458,22 @@
       "genero": "Ação",
       "jogadores": 1,
       "geradoPorIA": true
+    },
+    {
+      "id": "4",
+      "titulo": "Sonic Mania",
+      "desc": "Sonic Mania revive a era dourada dos clássicos de plataforma, trazendo de volta os icônicos anéis, loops e velocidade alucinante em níveis reimaginados e novos. Com gráficos que mesclam pixel art detalhada e trilha sonora vibrante, o jogo oferece desafios que agradam tanto veteranos quanto novos fãs, mantendo o ritmo frenético que define a série.",
+      "capa": "covers/covers_ps4/sonic-mania.webp",
+      "logo": "play_game_logos/sonic-mania-logo.webp",
+      "background": "backgrounds/sonic-mania-hero.webp",
+      "hours": "10h",
+      "year": "2017",
+      "rate": "9.0",
+      "rom": "https://romsfun.com/download/sonic-mania-40290",
+      "destaque": false,
+      "genero": "Plataforma",
+      "jogadores": 2,
+      "geradoPorIA": true
     }
   ],
   "xbox": [],
