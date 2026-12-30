@@ -3097,19 +3097,6 @@
   ],
   "wii": [
     {
-      "id": "1",
-      "titulo": "Pokémon Mystery Dungeon: Go For It! Radiant Adventure Squad",
-      "desc": "",
-      "capa": "covers/covers_wii/pokemon-mystery-dungeon-go-for-it-radiant-adventure-squad.webp",
-      "logo": "play_game_logos/pokemon-mystery-dungeon-go-for-it-radiant-adventure-squad-logo.webp",
-      "background": "backgrounds/pokemon-mystery-dungeon-go-for-it-radiant-adventure-squad-hero.webp",
-      "hours": "",
-      "year": "",
-      "rate": "",
-      "rom": "https://romsfun.com/download/pokemon-mystery-dungeon-go-for-it-radiant-adventure-squad-153647/1",
-      "destaque": false
-    },
-    {
       "id": "2",
       "titulo": "Super Smash Bros. Brawl",
       "desc": "Super Smash Bros. Brawl reúne um vasto elenco de personagens icônicos de diversas franquias da Nintendo em frenéticas batalhas de arena. Com modos variados, incluindo aventuras, desafios e partidas rápidas, o jogo oferece ação constante e estratégias únicas para cada lutador, garantindo diversão para novatos e veteranos.",
