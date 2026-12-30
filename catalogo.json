@@ -3046,6 +3046,22 @@
       "genero": "Estratégia",
       "jogadores": 1,
       "geradoPorIA": true
+    },
+    {
+      "id": "2",
+      "titulo": "Pokémon Alpha Sapphire",
+      "desc": "Em uma jornada épica pela região de Hoenn, você assume o papel de um jovem treinador que busca restaurar o equilíbrio entre o mundo dos humanos e dos Pokémon. Ao enfrentar a ameaça da Equipe Magma ou da Equipe Aqua, você explora cidades vibrantes, cavernas misteriosas e mares profundos, capturando criaturas únicas e desvendando segredos antigos. Cada batalha e decisão moldam seu caminho rumo ao título de Campeão da Liga Pokémon.",
+      "capa": "covers/covers_n3ds/pokemon-alpha-sapphire.webp",
+      "logo": "play_game_logos/pokemon-alpha-sapphire-logo.webp",
+      "background": "backgrounds/pokemon-alpha-sapphire-hero.webp",
+      "hours": "30h",
+      "year": "2014",
+      "rate": "8.5",
+      "rom": "https://romsfun.com/download/pokemon-alpha-sapphire-42784/5",
+      "destaque": false,
+      "genero": "RPG",
+      "jogadores": 1,
+      "geradoPorIA": true
     }
   ],
   "saturn": [
