@@ -2660,6 +2660,22 @@
       "genero": "Esporte",
       "jogadores": 8,
       "geradoPorIA": true
+    },
+    {
+      "id": "9",
+      "titulo": "God of War: Ghost of Sparta",
+      "desc": "Kratos retorna à sua terra natal, a misteriosa Esparta, para enfrentar sombras do passado e descobrir segredos que podem mudar seu destino. Em uma jornada repleta de deuses, monstros e batalhas épicas, ele deve confrontar antigos inimigos enquanto desvenda a verdade sobre sua própria linhagem.",
+      "capa": "covers/covers_psp/god-of-war-ghost-of-sparta.webp",
+      "logo": "play_game_logos/god-of-war-ghost-of-sparta-logo.webp",
+      "background": "backgrounds/god-of-war-ghost-of-sparta-hero.webp",
+      "hours": "10h",
+      "year": "2010",
+      "rate": "9.0",
+      "rom": "https://romsfun.com/download/god-of-war-ghost-of-sparta-160387-11101/4",
+      "destaque": false,
+      "genero": "Ação",
+      "jogadores": 1,
+      "geradoPorIA": true
     }
   ],
   "gc": [
