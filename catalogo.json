@@ -3314,6 +3314,22 @@
       "genero": "Ação",
       "jogadores": 1,
       "geradoPorIA": true
+    },
+    {
+      "id": "2",
+      "titulo": "Worms Armageddon",
+      "desc": "Worms Armageddon coloca equipes de vermes armados com um arsenal absurdo em campos destrutíveis, onde cada turno exige estratégia e criatividade para eliminar os adversários. O humor irreverente e a variedade de armas garantem partidas imprevisíveis e cheias de explosões, tornando cada partida única e divertida.",
+      "capa": "covers/covers_pc/worms-armageddon.webp",
+      "logo": "play_game_logos/worms-armageddon-logo.webp",
+      "background": "backgrounds/worms-armageddon-hero.webp",
+      "hours": "15h",
+      "year": "1999",
+      "rate": "8.5",
+      "rom": "https://romsfun.com/download/worms-armageddon-5-280852/1",
+      "destaque": false,
+      "genero": "Estratégia",
+      "jogadores": 4,
+      "geradoPorIA": true
     }
   ]
 }
