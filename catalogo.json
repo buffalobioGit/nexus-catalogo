@@ -3000,7 +3000,21 @@
       "geradoPorIA": true
     }
   ],
-  "ws": [],
+  "ws": [
+    {
+      "id": "1",
+      "titulo": "Kaze no NOTAM",
+      "desc": "",
+      "capa": "covers/covers_ws/kaze-no-notam.webp",
+      "logo": "play_game_logos/kaze-no-notam-logo.webp",
+      "background": "backgrounds/kaze-no-notam-hero.webp",
+      "hours": "",
+      "year": "",
+      "rate": "",
+      "rom": "https://romsfun.com/download/kaze-no-klonoa-moonlight-museum-207479/1",
+      "destaque": false
+    }
+  ],
   "wii": [
     {
       "id": "1",
