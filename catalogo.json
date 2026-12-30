@@ -3378,6 +3378,22 @@
       "genero": "Tiro",
       "jogadores": 2,
       "geradoPorIA": true
+    },
+    {
+      "id": "6",
+      "titulo": "Outlast 2",
+      "desc": "Em Outlast 2, você assume o papel de um jornalista investigativo que, junto à sua esposa, se vê preso em uma região remota e perturbadora, onde cultos sinistros e horrores sobrenaturais dominam a paisagem. Enquanto busca respostas, o medo se torna constante, exigindo coragem para enfrentar visões macabras e desvendar segredos obscuros que ameaçam sua sanidade.",
+      "capa": "covers/covers_pc/outlast-2.webp",
+      "logo": "play_game_logos/outlast-2-logo.webp",
+      "background": "backgrounds/outlast-2-hero.webp",
+      "hours": "6h",
+      "year": "2017",
+      "rate": "7.3",
+      "rom": "https://romsfun.com/download/outlast-2-192738/1",
+      "destaque": false,
+      "genero": "Terror",
+      "jogadores": 1,
+      "geradoPorIA": true
     }
   ],
   "ps3": [],
