@@ -3492,7 +3492,24 @@
       "geradoPorIA": true
     }
   ],
-  "xbox": [],
+  "xbox": [
+    {
+      "id": "1",
+      "titulo": "Fable",
+      "desc": "Em um mundo de fantasia vibrante, você assume o papel de um herói cujo destino é moldado pelas escolhas morais ao longo da jornada. Cada decisão, boa ou má, influencia a aparência, habilidades e até o futuro da terra ao seu redor, criando uma experiência única e imersiva que combina humor, aventura e consequências épicas.",
+      "capa": "covers/covers_xbox/fable.webp",
+      "logo": "play_game_logos/fable-logo.webp",
+      "background": "backgrounds/fable-hero.webp",
+      "hours": "15h",
+      "year": "2004",
+      "rate": "8.5",
+      "rom": "https://romsfun.com/download/fable-41742/5",
+      "destaque": false,
+      "genero": "RPG",
+      "jogadores": 1,
+      "geradoPorIA": true
+    }
+  ],
   "x360": [
     {
       "id": "1",
