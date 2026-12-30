@@ -3136,7 +3136,24 @@
       "geradoPorIA": true
     }
   ],
-  "dc": [],
+  "dc": [
+    {
+      "id": "1",
+      "titulo": "Sonic Adventure",
+      "desc": "Sonic Adventure leva o ouriço azul ao mundo tridimensional da Dreamcast, onde velocidade e exploração se entrelaçam em missões cheias de ação e desafios. Cada personagem possui habilidades únicas, permitindo ao jogador alternar entre corridas frenéticas, puzzles e combates, enquanto desvenda uma trama que mistura ciência e magia.",
+      "capa": "covers/covers_dc/sonic-adventure.webp",
+      "logo": "play_game_logos/sonic-adventure-logo.webp",
+      "background": "backgrounds/sonic-adventure-hero.webp",
+      "hours": "15h",
+      "year": "1998",
+      "rate": "8.5",
+      "rom": "https://romsfun.com/download/sonic-adventure-3-79173/11",
+      "destaque": false,
+      "genero": "Ação",
+      "jogadores": 1,
+      "geradoPorIA": true
+    }
+  ],
   "pc": [
     {
       "id": "1",
