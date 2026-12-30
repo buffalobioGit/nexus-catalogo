@@ -2612,6 +2612,22 @@
       "genero": "Ação",
       "jogadores": 1,
       "geradoPorIA": true
+    },
+    {
+      "id": "6",
+      "titulo": "Grand Theft Auto: Vice City Stories",
+      "desc": "Em Vice City Stories, você assume o papel de Victor Vance, um jovem ambicioso que busca seu lugar no submundo criminal da vibrante Vice City dos anos 80. Enquanto constrói seu império, enfrenta gangues rivais, policiais corruptos e decisões que moldam seu futuro, tudo em um mundo aberto repleto de missões, carros icônicos e trilha sonora nostálgica.",
+      "capa": "covers/covers_psp/grand-theft-auto-vice-city-stories.webp",
+      "logo": "play_game_logos/grand-theft-auto-vice-city-stories-logo.webp",
+      "background": "backgrounds/grand-theft-auto-vice-city-stories-hero.webp",
+      "hours": "12h",
+      "year": "2006",
+      "rate": "8.5",
+      "rom": "https://romsfun.com/download/grand-theft-auto-vice-city-stories-11125/2",
+      "destaque": false,
+      "genero": "Ação",
+      "jogadores": 1,
+      "geradoPorIA": true
     }
   ],
   "gc": [
