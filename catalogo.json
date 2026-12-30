@@ -3116,6 +3116,22 @@
       "genero": "Plataforma",
       "jogadores": 1,
       "geradoPorIA": true
+    },
+    {
+      "id": "2",
+      "titulo": "Castle of Illusion starring Mickey Mouse",
+      "desc": "Mickey Mouse embarca em uma jornada mágica para resgatar a princesa Minnie das garras da feiticeira Mizrabel. Percorrendo castelos encantados, florestas sombrias e masmorras repletas de armadilhas, ele usa suas habilidades de salto e magia para superar desafios e derrotar inimigos. Uma aventura de plataforma repleta de charme e nostalgia.",
+      "capa": "covers/covers_gg/castle-of-illusion-starring-mickey-mouse.webp",
+      "logo": "play_game_logos/castle-of-illusion-starring-mickey-mouse-logo.webp",
+      "background": "backgrounds/castle-of-illusion-starring-mickey-mouse-hero.webp",
+      "hours": "7h",
+      "year": "1990",
+      "rate": "8.2",
+      "rom": "https://romsfun.com/download/castle-of-illusion-starring-mickey-mouse-3-122763/2",
+      "destaque": false,
+      "genero": "Plataforma",
+      "jogadores": 1,
+      "geradoPorIA": true
     }
   ],
   "s32x": [
