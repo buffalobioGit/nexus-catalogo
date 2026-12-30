@@ -3553,6 +3553,22 @@
       "genero": "Tiro",
       "jogadores": 2,
       "geradoPorIA": true
+    },
+    {
+      "id": "5",
+      "titulo": "Halo 2",
+      "desc": "Em Halo 2, o lendário super-soldado Master Chief retorna para enfrentar uma ameaça alienígena ainda maior, enquanto rivalidades internas entre facções humanas se intensificam. A campanha combina batalhas épicas em planetas exóticos, sequências de veículos dinâmicas e reviravoltas que ampliam o universo da franquia, oferecendo uma experiência cinematográfica e imersiva para os fãs de ficção científica.",
+      "capa": "covers/covers_xbox/halo-2.webp",
+      "logo": "play_game_logos/halo-2-logo.webp",
+      "background": "backgrounds/halo-2-hero.webp",
+      "hours": "12h",
+      "year": "2004",
+      "rate": "9.2",
+      "rom": "https://romsfun.com/download/halo-2-41727/9",
+      "destaque": false,
+      "genero": "Tiro",
+      "jogadores": 2,
+      "geradoPorIA": true
     }
   ],
   "x360": [
