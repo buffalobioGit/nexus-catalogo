@@ -3524,6 +3524,19 @@
       "genero": "Ação",
       "jogadores": 1,
       "geradoPorIA": true
+    },
+    {
+      "id": "3",
+      "titulo": "Pokémon Blaze Black 2 Redux",
+      "desc": "",
+      "capa": "covers/covers_xbox/pokemon-blaze-black-2-redux.webp",
+      "logo": "play_game_logos/pokemon-blaze-black-2-redux-logo.webp",
+      "background": "backgrounds/pokemon-blaze-black-2-redux-hero.webp",
+      "hours": "",
+      "year": "",
+      "rate": "",
+      "rom": "https://romsfun.com/download/black-2-99586/3",
+      "destaque": false
     }
   ],
   "x360": [
