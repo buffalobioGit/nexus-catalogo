@@ -3085,7 +3085,21 @@
       "geradoPorIA": true
     }
   ],
-  "sms": [],
+  "sms": [
+    {
+      "id": "1",
+      "titulo": "Marble in Sonic the Hedgehog",
+      "desc": "",
+      "capa": "",
+      "logo": "",
+      "background": "",
+      "hours": "",
+      "year": "",
+      "rate": "",
+      "rom": "https://romsfun.com/download/marble-in-sonic-the-hedgehog-301794/1",
+      "destaque": false
+    }
+  ],
   "gg": [],
   "s32x": [],
   "dc": [],
