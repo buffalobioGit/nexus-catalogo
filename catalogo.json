@@ -3490,6 +3490,22 @@
       "genero": "Plataforma",
       "jogadores": 1,
       "geradoPorIA": true
+    },
+    {
+      "id": "6",
+      "titulo": "Marvel's Spider-Man",
+      "desc": "Em Nova York, Peter Parker equilibra sua vida como fotógrafo e como o icônico Homem-Aranha, enfrentando uma teia de ameaças que vão de criminosos de rua a vilões poderosos. A trama mergulha nas relações pessoais de Peter, enquanto ele protege a cidade com habilidades ágeis e um senso de responsabilidade crescente.",
+      "capa": "covers/covers_ps4/marvel-s-spider-man.webp",
+      "logo": "play_game_logos/marvel-s-spider-man-logo.webp",
+      "background": "backgrounds/marvel-s-spider-man-hero.webp",
+      "hours": "20h",
+      "year": "2018",
+      "rate": "9.0",
+      "rom": "https://romsfun.com/download/marvels-spider-man-id2-39931/1",
+      "destaque": false,
+      "genero": "Ação",
+      "jogadores": 1,
+      "geradoPorIA": true
     }
   ],
   "xbox": [],
