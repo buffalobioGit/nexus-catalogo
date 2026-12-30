@@ -3145,6 +3145,22 @@
       "rate": "",
       "rom": "https://romsfun.com/download/tails-adventure-123337/1",
       "destaque": false
+    },
+    {
+      "id": "4",
+      "titulo": "Sonic Drift 2",
+      "desc": "Sonic Drift 2 leva o icônico ouriço azul às pistas de corrida, oferecendo corridas frenéticas em pistas cheias de curvas fechadas e obstáculos desafiadores. Com personagens da franquia, power-ups estratégicos e modos de competição, o jogo combina velocidade e habilidade, proporcionando uma experiência de corrida vibrante para os fãs da série.",
+      "capa": "covers/covers_gg/sonic-drift-2.webp",
+      "logo": "play_game_logos/sonic-drift-2-logo.webp",
+      "background": "backgrounds/sonic-drift-2-hero.webp",
+      "hours": "5h",
+      "year": "1995",
+      "rate": "7.0",
+      "rom": "https://romsfun.com/download/sonic-drift-2-123257/1",
+      "destaque": false,
+      "genero": "Corrida",
+      "jogadores": 2,
+      "geradoPorIA": true
     }
   ],
   "s32x": [
