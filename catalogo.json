@@ -3573,6 +3573,22 @@
       "genero": "Tiro",
       "jogadores": 4,
       "geradoPorIA": true
+    },
+    {
+      "id": "6",
+      "titulo": "Rayman Legends",
+      "desc": "Em Rayman Legends, o herói sem braços e seus amigos embarcam numa jornada épica através de mundos vibrantes e repletos de desafios musicais. Cada nível combina arte deslumbrante, ritmo contagiante e mecânicas de plataforma que exigem precisão e criatividade, oferecendo uma experiência cooperativa inesquecível para até quatro jogadores.",
+      "capa": "covers/covers_x360/rayman-legends.webp",
+      "logo": "play_game_logos/rayman-legends-logo.webp",
+      "background": "backgrounds/rayman-legends-hero.webp",
+      "hours": "20h",
+      "year": "2013",
+      "rate": "9.0",
+      "rom": "https://romsfun.com/download/rayman-legends-5-98224/1",
+      "destaque": false,
+      "genero": "Plataforma",
+      "jogadores": 4,
+      "geradoPorIA": true
     }
   ]
 }
