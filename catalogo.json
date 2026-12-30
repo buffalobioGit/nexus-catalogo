@@ -2840,6 +2840,22 @@
       "genero": "RPG",
       "jogadores": 1,
       "geradoPorIA": true
+    },
+    {
+      "id": "9",
+      "titulo": "Street Fighter II Turbo",
+      "desc": "Street Fighter II Turbo traz a icônica batalha de artes marciais para o Super Nintendo, aprimorando a jogabilidade clássica com movimentos mais rápidos e combos refinados. Os oito lutadores carismáticos enfrentam-se em arenas vibrantes, oferecendo duelos intensos que exigem timing preciso e estratégia. Cada confronto é uma prova de habilidade, tornando o título um marco dos jogos de luta competitivos.",
+      "capa": "covers/covers_snes/street-fighter-ii-turbo.webp",
+      "logo": "play_game_logos/street-fighter-ii-turbo-logo.webp",
+      "background": "backgrounds/street-fighter-ii-turbo-hero.webp",
+      "hours": "8h",
+      "year": "1992",
+      "rate": "9.0",
+      "rom": "https://romsfun.com/download/street-fighter-ii-turbo-7073/5",
+      "destaque": false,
+      "genero": "Luta",
+      "jogadores": 2,
+      "geradoPorIA": true
     }
   ],
   "nes": [
