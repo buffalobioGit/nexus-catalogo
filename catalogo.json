@@ -3330,6 +3330,22 @@
       "genero": "Estratégia",
       "jogadores": 4,
       "geradoPorIA": true
+    },
+    {
+      "id": "3",
+      "titulo": "Worms World Party Remastered",
+      "desc": "Em Worms World Party Remastered, equipes de vermes armados com um arsenal cômico de armas e ferramentas se enfrentam em campos de batalha repletos de obstáculos e estratégias. Cada turno exige planejamento cuidadoso, pois o terreno destrutível e os itens inesperados podem mudar o rumo da partida, proporcionando partidas cheias de humor e tensão.",
+      "capa": "covers/covers_pc/worms-world-party-remastered.webp",
+      "logo": "play_game_logos/worms-world-party-remastered-logo.webp",
+      "background": "backgrounds/worms-world-party-remastered-hero.webp",
+      "hours": "8h",
+      "year": "2001",
+      "rate": "8.2",
+      "rom": "https://romsfun.com/download/worms-world-party-remastered-200405/1",
+      "destaque": false,
+      "genero": "Estratégia",
+      "jogadores": 4,
+      "geradoPorIA": true
     }
   ]
 }
