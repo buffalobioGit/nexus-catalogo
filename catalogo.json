@@ -3409,7 +3409,21 @@
       "destaque": false
     }
   ],
-  "ps3": [],
+  "ps3": [
+    {
+      "id": "1",
+      "titulo": "Mortal Kombat X",
+      "desc": "",
+      "capa": "covers/covers_ps3/mortal-kombat-x.webp",
+      "logo": "play_game_logos/mortal-kombat-x-logo.webp",
+      "background": "backgrounds/mortal-kombat-x-hero.webp",
+      "hours": "",
+      "year": "",
+      "rate": "",
+      "rom": "https://romsfun.com/download/mortal-kombat-x-1-36163/2",
+      "destaque": false
+    }
+  ],
   "ps4": [
     {
       "id": "1",
