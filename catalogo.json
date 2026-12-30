@@ -3541,6 +3541,22 @@
       "genero": "Plataforma",
       "jogadores": 1,
       "geradoPorIA": true
+    },
+    {
+      "id": "4",
+      "titulo": "Forza Horizon 2",
+      "desc": "Em Forza Horizon 2, você explora um vasto mundo aberto inspirado nas paisagens da Europa, competindo em corridas dinâmicas que vão de circuitos urbanos a rotas costeiras. O jogo combina um visual impressionante com uma trilha sonora eclética, incentivando a personalização de veículos e a descoberta de eventos secretos enquanto você vive a liberdade de dirigir sem limites.",
+      "capa": "covers/covers_x360/forza-horizon-2.webp",
+      "logo": "play_game_logos/forza-horizon-2-logo.webp",
+      "background": "backgrounds/forza-horizon-2-hero.webp",
+      "hours": "20h",
+      "year": "2014",
+      "rate": "9.0",
+      "rom": "https://romsfun.com/download/forza-horizon-2-48030/2",
+      "destaque": false,
+      "genero": "Corrida",
+      "jogadores": 2,
+      "geradoPorIA": true
     }
   ]
 }
