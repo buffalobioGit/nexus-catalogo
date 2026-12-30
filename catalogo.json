@@ -3100,7 +3100,24 @@
       "destaque": false
     }
   ],
-  "gg": [],
+  "gg": [
+    {
+      "id": "1",
+      "titulo": "Sonic the Hedgehog",
+      "desc": "Sonic the Hedgehog chega ao Game Gear trazendo a velocidade icônica do ouriço azul em uma aventura de plataforma repleta de loops, anéis e inimigos desafiadores. Em percursos vibrantes, o jogador deve resgatar os animais capturados pelo Dr. Eggman, explorando fases cheias de segredos e caminhos alternativos que testam reflexos e timing.",
+      "capa": "covers/covers_gg/sonic-the-hedgehog.webp",
+      "logo": "play_game_logos/sonic-the-hedgehog-logo.webp",
+      "background": "backgrounds/sonic-the-hedgehog-hero.webp",
+      "hours": "8h",
+      "year": "1991",
+      "rate": "8.2",
+      "rom": "https://romsfun.com/download/sonic-the-hedgehog-9-123261/1",
+      "destaque": false,
+      "genero": "Plataforma",
+      "jogadores": 1,
+      "geradoPorIA": true
+    }
+  ],
   "s32x": [],
   "dc": [],
   "pc": [
