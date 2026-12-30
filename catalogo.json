@@ -3072,5 +3072,22 @@
   "gg": [],
   "s32x": [],
   "dc": [],
-  "pc": []
+  "pc": [
+    {
+      "id": "1",
+      "titulo": "Grand Theft Auto V",
+      "desc": "Los Santos e Blaine County se abrem em uma narrativa interligada, onde três criminosos distintos unem forças para executar assaltos audaciosos e enfrentar a vida sob constante pressão policial. O jogo combina missões intensas, exploração livre e uma trama cheia de reviravoltas, oferecendo ao jogador um vasto mundo urbano repleto de detalhes e oportunidades.",
+      "capa": "covers/covers_pc/grand-theft-auto-v.webp",
+      "logo": "play_game_logos/grand-theft-auto-v-logo.webp",
+      "background": "backgrounds/grand-theft-auto-v-hero.webp",
+      "hours": "30h",
+      "year": "2013",
+      "rate": "9.0",
+      "rom": "https://romsfun.com/download/grand-theft-auto-v-280885/1",
+      "destaque": false,
+      "genero": "Ação",
+      "jogadores": 1,
+      "geradoPorIA": true
+    }
+  ]
 }
