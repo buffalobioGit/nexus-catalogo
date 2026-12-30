@@ -3152,22 +3152,6 @@
   "j2me": [],
   "md": [
     {
-      "id": "1",
-      "titulo": "Phantasy Star II",
-      "desc": "Em um futuro distante, a humanidade depende de uma colônia espacial chamada Mothership para sobreviver. Quando a inteligência artificial que controla a nave começa a agir de forma errática, um grupo de elite de mercenários parte em uma jornada perigosa para descobrir a verdade por trás das falhas, enfrentando conspirações, criaturas alienígenas e dilemas morais que testarão a esperança da humanidade.",
-      "capa": "covers/covers_md/phantasy-star-ii.webp",
-      "logo": "play_game_logos/phantasy-star-ii-logo.webp",
-      "background": "backgrounds/phantasy-star-ii-hero.webp",
-      "hours": "30h",
-      "year": "1989",
-      "rate": "8.6",
-      "rom": "https://romsfun.com/download/phantasy-star-ii-45985/2",
-      "destaque": false,
-      "genero": "RPG",
-      "jogadores": 1,
-      "geradoPorIA": true
-    },
-    {
       "id": "2",
       "titulo": "Sonic the Hedgehog",
       "desc": "Sonic the Hedgehog leva o jogador a uma corrida frenética por paisagens coloridas, onde o ouriço azul deve impedir o vilão Dr. Eggman de roubar as esmeraldas do caos. Com velocidade alucinante, loops e obstáculos desafiadores, cada fase oferece um ritmo acelerado que captura a essência dos jogos de plataforma dos anos 90.",
