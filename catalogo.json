@@ -3346,6 +3346,22 @@
       "genero": "Estratégia",
       "jogadores": 4,
       "geradoPorIA": true
+    },
+    {
+      "id": "4",
+      "titulo": "Worms 2",
+      "desc": "Worms 2 leva a guerra dos vermes a um novo patamar, combinando humor ácido com estratégias de destruição em turnos. Em campos de batalha repletos de obstáculos, você controla equipes de pequenos soldados equipados com armas improvisadas, planejando cada disparo para eliminar os adversários enquanto aproveita o terreno ao seu favor.",
+      "capa": "covers/covers_pc/worms-2.webp",
+      "logo": "play_game_logos/worms-2-logo.webp",
+      "background": "backgrounds/worms-2-hero.webp",
+      "hours": "8h",
+      "year": "1997",
+      "rate": "8.5",
+      "rom": "https://romsfun.com/download/worms-2-2-200363/1",
+      "destaque": false,
+      "genero": "Estratégia",
+      "jogadores": 4,
+      "geradoPorIA": true
     }
   ]
 }
