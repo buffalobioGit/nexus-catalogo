@@ -3422,6 +3422,22 @@
       "rate": "",
       "rom": "https://romsfun.com/download/mortal-kombat-x-1-36163/2",
       "destaque": false
+    },
+    {
+      "id": "2",
+      "titulo": "God of War III",
+      "desc": "Kratos retorna ao Olimpo em busca de vingança, liderando uma guerra épica contra os deuses gregos. Em uma jornada repleta de combates brutais, quebra-cabeças e momentos cinematográficos, ele confronta seu passado enquanto destrói titãs e desafia o destino dos deuses.",
+      "capa": "covers/covers_ps3/god-of-war-iii.webp",
+      "logo": "play_game_logos/god-of-war-iii-logo.webp",
+      "background": "backgrounds/god-of-war-iii-hero.webp",
+      "hours": "15h",
+      "year": "2010",
+      "rate": "9.0",
+      "rom": "https://romsfun.com/download/god-of-war-iii-42825-34746/5",
+      "destaque": false,
+      "genero": "Ação",
+      "jogadores": 1,
+      "geradoPorIA": true
     }
   ],
   "ps4": [
