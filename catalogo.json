@@ -3410,7 +3410,24 @@
     }
   ],
   "ps3": [],
-  "ps4": [],
+  "ps4": [
+    {
+      "id": "1",
+      "titulo": "Cuphead",
+      "desc": "Em um mundo de animação dos anos 1930, Cuphead e seu irmão Mugman desafiam o diabo após perderem uma aposta. Para recuperar suas almas, eles embarcam numa jornada repleta de chefões extravagantes, onde cada batalha exige reflexos precisos, timing impecável e estratégias criativas. O visual desenhado à mão e a trilha sonora de jazz dão vida a um desafio tão belo quanto implacável.",
+      "capa": "covers/covers_ps4/cuphead.webp",
+      "logo": "play_game_logos/cuphead-logo.webp",
+      "background": "backgrounds/cuphead-hero.webp",
+      "hours": "8h",
+      "year": "2017",
+      "rate": "9.0",
+      "rom": "https://romsfun.com/download/cuphead-94325/1",
+      "destaque": false,
+      "genero": "Plataforma",
+      "jogadores": 2,
+      "geradoPorIA": true
+    }
+  ],
   "xbox": [],
   "x360": []
 }
