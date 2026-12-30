@@ -3166,6 +3166,22 @@
       "genero": "RPG",
       "jogadores": 1,
       "geradoPorIA": true
+    },
+    {
+      "id": "2",
+      "titulo": "Sonic the Hedgehog",
+      "desc": "Sonic the Hedgehog leva o jogador a uma corrida frenética por paisagens coloridas, onde o ouriço azul deve impedir o vilão Dr. Eggman de roubar as esmeraldas do caos. Com velocidade alucinante, loops e obstáculos desafiadores, cada fase oferece um ritmo acelerado que captura a essência dos jogos de plataforma dos anos 90.",
+      "capa": "covers/covers_md/sonic-the-hedgehog.webp",
+      "logo": "play_game_logos/sonic-the-hedgehog-logo.webp",
+      "background": "backgrounds/sonic-the-hedgehog-hero.webp",
+      "hours": "8h",
+      "year": "1991",
+      "rate": "8.6",
+      "rom": "https://romsfun.com/download/sonic-the-hedgehog-31156/2",
+      "destaque": false,
+      "genero": "Plataforma",
+      "jogadores": 1,
+      "geradoPorIA": true
     }
   ],
   "sms": [
