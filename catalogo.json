@@ -3537,6 +3537,22 @@
       "rate": "",
       "rom": "https://romsfun.com/download/black-2-99586/3",
       "destaque": false
+    },
+    {
+      "id": "4",
+      "titulo": "Halo: Combat Evolved",
+      "desc": "Em um futuro distante, o soldado Master Chief desperta em um anel artificial chamado Halo, enfrentando alienígenas implacáveis enquanto desvenda segredos que podem salvar a humanidade. A ação intensa combina tiroteios estratégicos, exploração de ambientes alienígenas e momentos épicos de heroísmo, tudo com uma narrativa que prende o jogador desde o primeiro disparo.",
+      "capa": "covers/covers_xbox/halo-combat-evolved.webp",
+      "logo": "play_game_logos/halo-combat-evolved-logo.webp",
+      "background": "backgrounds/halo-combat-evolved-hero.webp",
+      "hours": "10h",
+      "year": "2001",
+      "rate": "9.2",
+      "rom": "https://romsfun.com/download/halo-combat-evolved-41730/2",
+      "destaque": false,
+      "genero": "Tiro",
+      "jogadores": 2,
+      "geradoPorIA": true
     }
   ],
   "x360": [
