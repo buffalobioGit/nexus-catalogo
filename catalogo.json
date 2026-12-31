@@ -3861,6 +3861,22 @@
       "genero": "Plataforma",
       "jogadores": 4,
       "geradoPorIA": true
+    },
+    {
+      "id": "7",
+      "titulo": "Minecraft: Xbox 360 Edition",
+      "desc": "Explore um mundo aberto feito de blocos onde a criatividade é a sua maior ferramenta. Construa, mine e sobreviva em paisagens infinitas, enfrentando criaturas e desafios enquanto molda seu próprio universo pixelado.",
+      "capa": "covers/covers_x360/minecraft-xbox-360-edition.webp",
+      "logo": "play_game_logos/minecraft-xbox-360-edition-logo.webp",
+      "background": "backgrounds/minecraft-xbox-360-edition-hero.webp",
+      "hours": "30h",
+      "year": "2012",
+      "rate": "9.2",
+      "rom": "https://romsfun.com/download/minecraft-xbox-360-edition-97598/1",
+      "destaque": false,
+      "genero": "Aventura",
+      "jogadores": 4,
+      "geradoPorIA": true
     }
   ]
 }
