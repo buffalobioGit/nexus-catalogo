@@ -3368,6 +3368,22 @@
       "genero": "Plataforma",
       "jogadores": 1,
       "geradoPorIA": true
+    },
+    {
+      "id": "2",
+      "titulo": "Doom",
+      "desc": "Doom transporta o jogador para um complexo de bases marcianas infestadas por demônios, onde cada corredor esconde horrores e armas poderosas. Com ritmo frenético e ambientes sombrios, o clássico redefine o tiro em primeira pessoa, oferecendo ação constante e desafios intensos.",
+      "capa": "covers/covers_s32x/doom.webp",
+      "logo": "play_game_logos/doom-logo.webp",
+      "background": "backgrounds/doom-hero.webp",
+      "hours": "12h",
+      "year": "1994",
+      "rate": "9.0",
+      "rom": "https://romsfun.com/download/doom-9-181359/12",
+      "destaque": false,
+      "genero": "Tiro",
+      "jogadores": 1,
+      "geradoPorIA": true
     }
   ],
   "dc": [
