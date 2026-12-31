@@ -3618,6 +3618,22 @@
       "genero": "Ação",
       "jogadores": 1,
       "geradoPorIA": true
+    },
+    {
+      "id": "3",
+      "titulo": "Sonic Generations",
+      "desc": "Sonic Generations celebra o legado do ouriço azul ao reunir duas eras distintas em uma única aventura. O jogo combina o estilo clássico de 2D com a velocidade fluida em 3D, permitindo que os jogadores revivam níveis icônicos reimaginados enquanto enfrentam desafios cheios de adrenalina. Cada fase traz trilhas sonoras remasterizadas que reforçam a nostalgia e a energia frenética que definem a série.",
+      "capa": "covers/covers_ps3/sonic-generations.webp",
+      "logo": "play_game_logos/sonic-generations-logo.webp",
+      "background": "backgrounds/sonic-generations-hero.webp",
+      "hours": "12h",
+      "year": "2011",
+      "rate": "8.2",
+      "rom": "https://romsfun.com/download/sonic-generations-2-35872/2",
+      "destaque": false,
+      "genero": "Plataforma",
+      "jogadores": 1,
+      "geradoPorIA": true
     }
   ],
   "ps4": [
