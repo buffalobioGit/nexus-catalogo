@@ -3445,6 +3445,19 @@
       "genero": "Corrida",
       "jogadores": 2,
       "geradoPorIA": true
+    },
+    {
+      "id": "7",
+      "titulo": "The Amazing Spider-Man",
+      "desc": "",
+      "capa": "covers/covers_s32x/the-amazing-spider-man.webp",
+      "logo": "play_game_logos/the-amazing-spider-man-logo.webp",
+      "background": "backgrounds/the-amazing-spider-man-hero.webp",
+      "hours": "",
+      "year": "",
+      "rate": "",
+      "rom": "https://romsfun.com/download/the-amazing-spider-man-web-of-fire-181411/1",
+      "destaque": false
     }
   ],
   "dc": [
