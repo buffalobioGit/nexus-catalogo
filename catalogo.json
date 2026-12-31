@@ -2530,6 +2530,22 @@
       "rate": "",
       "rom": "https://romsfun.com/download/gta-vice-city-remix-alpha-218341",
       "destaque": false
+    },
+    {
+      "id": "118",
+      "titulo": "Doom",
+      "desc": "Em Doom, você assume o papel de um fuzileiro espacial que acorda em um laboratório de pesquisa em Marte, apenas para descobrir que uma invasão demoníaca está devastando a colônia. Armado com um arsenal de armas poderosas, você deve atravessar corredores sombrios, laboratórios abandonados e paisagens alienígenas, enfrentando hordas de criaturas infernais enquanto desvenda os segredos da catástrofe. A ação frenética e o ritmo intenso garantem uma experiência de tiro em primeira pessoa que ainda impressiona.",
+      "capa": "covers/covers_ps2/doom.webp",
+      "logo": "play_game_logos/doom-logo.webp",
+      "background": "backgrounds/doom-hero.webp",
+      "hours": "12h",
+      "year": "2005",
+      "rate": "8.5",
+      "rom": "https://romsfun.com/download/doom-9-181359/1",
+      "destaque": false,
+      "genero": "Tiro",
+      "jogadores": 1,
+      "geradoPorIA": true
     }
   ],
   "psp": [
