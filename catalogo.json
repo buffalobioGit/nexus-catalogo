@@ -3400,6 +3400,19 @@
       "genero": "Tiro",
       "jogadores": 2,
       "geradoPorIA": true
+    },
+    {
+      "id": "4",
+      "titulo": "Sonic Robo Blast 2",
+      "desc": "",
+      "capa": "covers/covers_s32x/sonic-robo-blast-2.webp",
+      "logo": "play_game_logos/sonic-robo-blast-2-logo.webp",
+      "background": "backgrounds/sonic-robo-blast-2-hero.webp",
+      "hours": "",
+      "year": "",
+      "rate": "",
+      "rom": "https://romsfun.com/download/sonic-robo-blast-2-32x-287812/1",
+      "destaque": false
     }
   ],
   "dc": [
