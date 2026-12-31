@@ -3413,6 +3413,22 @@
       "rate": "",
       "rom": "https://romsfun.com/download/sonic-robo-blast-2-32x-287812/1",
       "destaque": false
+    },
+    {
+      "id": "5",
+      "titulo": "Mortal Kombat II",
+      "desc": "Mortal Kombat II eleva a brutalidade dos torneios de artes marciais ao introduzir novos lutadores, fatalities ainda mais sangrentos e arenas cheias de detalhes. Cada combate é um duelo de reflexos e estratégia, onde combos precisos e movimentos especiais definem o vencedor, garantindo ação intensa e memorável para os fãs de lutas.",
+      "capa": "covers/covers_s32x/mortal-kombat-ii.webp",
+      "logo": "play_game_logos/mortal-kombat-ii-logo.webp",
+      "background": "backgrounds/mortal-kombat-ii-hero.webp",
+      "hours": "8h",
+      "year": "1994",
+      "rate": "8.5",
+      "rom": "https://romsfun.com/download/mortal-kombat-ii-10-181375/2",
+      "destaque": false,
+      "genero": "Luta",
+      "jogadores": 2,
+      "geradoPorIA": true
     }
   ],
   "dc": [
