@@ -2546,6 +2546,22 @@
       "genero": "Tiro",
       "jogadores": 1,
       "geradoPorIA": true
+    },
+    {
+      "id": "119",
+      "titulo": "Star Wars Arcade",
+      "desc": "Em Star Wars Arcade, você pilota naves icônicas da saga em intensas missões de combate espacial, enfrentando ondas de inimigos e chefões lendários. A ação rápida e os visuais vibrantes trazem a sensação de estar dentro de uma batalha intergaláctica, enquanto você protege a galáxia ao som de trilhas épicas.",
+      "capa": "covers/covers_ps2/star-wars-arcade.webp",
+      "logo": "play_game_logos/star-wars-arcade-logo.webp",
+      "background": "backgrounds/star-wars-arcade-hero.webp",
+      "hours": "2h",
+      "year": "2000",
+      "rate": "7.5",
+      "rom": "https://romsfun.com/download/star-wars-arcade-181407/1",
+      "destaque": false,
+      "genero": "Tiro",
+      "jogadores": 2,
+      "geradoPorIA": true
     }
   ],
   "psp": [
