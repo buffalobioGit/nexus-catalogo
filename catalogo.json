@@ -3429,6 +3429,22 @@
       "genero": "Luta",
       "jogadores": 2,
       "geradoPorIA": true
+    },
+    {
+      "id": "6",
+      "titulo": "Virtua Racing Deluxe",
+      "desc": "Virtua Racing Deluxe traz a adrenalina das corridas em 3D ao console, oferecendo pistas icônicas e uma variedade de veículos que desafiam a gravidade. Com gráficos avançados para a época e controles precisos, o jogo entrega uma experiência de velocidade que cativa tanto novatos quanto veteranos das pistas virtuais.",
+      "capa": "covers/covers_s32x/virtua-racing-deluxe.webp",
+      "logo": "play_game_logos/virtua-racing-deluxe-logo.webp",
+      "background": "backgrounds/virtua-racing-deluxe-hero.webp",
+      "hours": "5h",
+      "year": "1994",
+      "rate": "8.5",
+      "rom": "https://romsfun.com/download/virtua-racing-deluxe-181427/6",
+      "destaque": false,
+      "genero": "Corrida",
+      "jogadores": 2,
+      "geradoPorIA": true
     }
   ],
   "dc": [
