@@ -3384,6 +3384,22 @@
       "genero": "Tiro",
       "jogadores": 1,
       "geradoPorIA": true
+    },
+    {
+      "id": "3",
+      "titulo": "Star Wars Arcade",
+      "desc": "Embarque em uma batalha intergaláctica repleta de ação frenética, pilotando naves icônicas do universo Star Wars contra ondas de inimigos. Os controles responsivos e os gráficos vibrantes do 32X trazem a sensação de estar dentro de um verdadeiro arcade espacial.",
+      "capa": "covers/covers_s32x/star-wars-arcade.webp",
+      "logo": "play_game_logos/star-wars-arcade-logo.webp",
+      "background": "backgrounds/star-wars-arcade-hero.webp",
+      "hours": "2h",
+      "year": "1994",
+      "rate": "7.5",
+      "rom": "https://romsfun.com/download/star-wars-arcade-181407/21",
+      "destaque": false,
+      "genero": "Tiro",
+      "jogadores": 2,
+      "geradoPorIA": true
     }
   ],
   "dc": [
