@@ -807,6 +807,22 @@
       "genero": "Ação",
       "logoOpaco": true,
       "jogadores": 1
+    },
+    {
+      "id": "51",
+      "titulo": "Bloody Roar",
+      "desc": "Bloody Roar mergulha o jogador em um torneio clandestino onde humanos podem se transformar em feras poderosas, combinando artes marciais com habilidades sobrenaturais. Cada combate destaca a fluidez dos movimentos e a variedade de criaturas, oferecendo duelos intensos que testam reflexos e estratégias. A atmosfera sombria e o estilo visual vibrante criam uma experiência marcante para fãs de lutas clássicas.",
+      "capa": "covers/covers_ps1/bloody-roar.webp",
+      "logo": "play_game_logos/bloody-roar-logo.webp",
+      "background": "backgrounds/bloody-roar-hero.webp",
+      "hours": "8h",
+      "year": "1998",
+      "rate": "7.5",
+      "rom": "https://romsfun.com/download/bloody-roar-bloody-roar-hyper-beast-duel-23400/1",
+      "destaque": false,
+      "genero": "Luta",
+      "jogadores": 2,
+      "geradoPorIA": true
     }
   ],
   "ps2": [
